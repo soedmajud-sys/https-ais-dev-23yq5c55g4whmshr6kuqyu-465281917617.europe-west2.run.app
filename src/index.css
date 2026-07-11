@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  --color-brand-green-50: #eff6ff;
+  --color-brand-green-100: #dbeafe;
+  --color-brand-green-650: #3b82f6;
+  --color-brand-green-600: #2563eb;
+  --color-brand-green-700: #1d4ed8;
+  --color-brand-green-800: #1e40af;
+  --color-brand-green-900: #1e3a8a;
+  --color-brand-green-950: #172554;
+
+  --color-brand-blue-50: #eff6ff;
+  --color-brand-blue-100: #dbeafe;
+  --color-brand-blue-650: #3b82f6;
+  --color-brand-blue-600: #2563eb;
+  --color-brand-blue-700: #1d4ed8;
+  --color-brand-blue-800: #1e40af;
+  --color-brand-blue-900: #1e3a8a;
+  --color-brand-blue-950: #172554;
+  
+  --color-brand-gold-50: #fffbeb;
+  --color-brand-gold-100: #fef3c7;
+  --color-brand-gold-500: #d97706;
+  --color-brand-gold-600: #b45309;
+  --color-brand-gold-700: #78350f;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fcfcfc;
+  color: #1f2937;
+}

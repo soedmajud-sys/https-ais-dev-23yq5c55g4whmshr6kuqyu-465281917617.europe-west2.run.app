@@ -1,0 +1,10 @@
+{
+  "name": "Remix: مكتب الوطن للخدمات العقارية",
+  "description": "المنصة الرقمية المتكاملة لمكتب الوطن للخدمات العقارية - تأجير، بيع وشراء العقارات وتوثيق العقود تحت إدارة وإشراف الأستاذ ماجد سعود العميري",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
